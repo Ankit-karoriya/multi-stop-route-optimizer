@@ -1,0 +1,35 @@
+{
+  "name": "route-optimizer",
+  "version": "1.0.0",
+  "description": "A SaaS application that finds the shortest route across multiple locations using an interactive world map.",
+  "homepage": "https://github.com/Ankit-karoriya/multi-stop-route-optimizer#readme",
+  "bugs": {
+    "url": "https://github.com/Ankit-karoriya/multi-stop-route-optimizer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ankit-karoriya/multi-stop-route-optimizer.git"
+  },
+  "license": "ISC",
+  "author": "Ankit Karoriya",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "seed": "node scripts/seedGraph.js"
+  },
+  "dependencies": {
+    "classic-level": "^3.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "install": "^0.13.0",
+    "mongoose": "^9.4.1",
+    "nodemon": "^3.1.14",
+    "npm": "^11.13.0",
+    "osm-pbf-parser-node": "^1.1.4",
+    "priorityqueuejs": "^2.0.0"
+  }
+}
